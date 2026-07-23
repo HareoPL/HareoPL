@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" width="480" height="270" role="img" aria-label="Dual CAN-FD STM32C542 Platform and ISO-TP Anti-Brick OTA Bootloader">
+  <defs>
+    <linearGradient id="cf-bg-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7faf9"/>
+      <stop offset="60%" stop-color="#eef4f3"/>
+      <stop offset="100%" stop-color="#e8f0ee"/>
+    </linearGradient>
+    <linearGradient id="cf-top-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0e7490"/>
+      <stop offset="55%" stop-color="#15803d"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Light Sage-Mist Canvas Matching Banner Palette -->
+  <rect x="1" y="1" width="478" height="268" rx="10" fill="url(#cf-bg-l)" stroke="#b8cac8" stroke-width="1.5"/>
+  <rect x="1" y="1" width="478" height="3" rx="1.5" fill="url(#cf-top-l)"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="440" height="44" rx="8" fill="#ffffff" stroke="#0e7490" stroke-width="1.4"/>
+  <circle cx="36" cy="40" r="3" fill="#b45309"/>
+  <text x="245" y="45" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#1e2a2c">STM32C542RC  ·  Cortex-M33 (144 MHz)  ·  FreeRTOS</text>
+
+  <!-- Left Block: Dual CAN-FD + Bridge -->
+  <rect x="20" y="78" width="210" height="126" rx="8" fill="#ffffff" stroke="#bccbc9" stroke-width="1.2"/>
+  <text x="125" y="102" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" fill="#0e7490">Dual CAN-FD Engine</text>
+  <rect x="36" y="114" width="178" height="24" rx="4" fill="#e1f2f5" stroke="#0e7490" stroke-width="1"/>
+  <text x="125" y="130" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#155e75">CAN1 &lt;-&gt; CAN2 Isolated</text>
+  <rect x="36" y="146" width="178" height="24" rx="4" fill="#e1f2f5" stroke="#0e7490" stroke-width="1"/>
+  <text x="125" y="162" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#155e75">CAN-UART PC Bridge</text>
+  <text x="125" y="191" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#4c5e5c">Hardware-Decoupled BSP</text>
+
+  <!-- Right Block: ISO-TP OTA Bootloader -->
+  <rect x="250" y="78" width="210" height="126" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="1.2"/>
+  <text x="355" y="102" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" fill="#15803d">ISO-TP OTA Bootloader</text>
+  <rect x="266" y="114" width="178" height="24" rx="4" fill="#e6f6ec" stroke="#15803d" stroke-width="1"/>
+  <text x="355" y="130" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#166534">ISO 15765-2 Multi-Frame</text>
+  <rect x="266" y="146" width="178" height="24" rx="4" fill="#e6f6ec" stroke="#15803d" stroke-width="1"/>
+  <text x="355" y="162" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#166534">CRC Check + Anti-Brick</text>
+  <text x="355" y="191" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#4c5e5c">Fail-Safe Recovery Mode</text>
+
+  <!-- Connector -->
+  <line x1="230" y1="141" x2="250" y2="141" stroke="#b45309" stroke-width="1.8"/>
+
+  <!-- Bottom Toolchain Strip -->
+  <rect x="20" y="220" width="440" height="32" rx="6" fill="#ffffff" stroke="#bccbc9" stroke-width="1"/>
+  <text x="240" y="240" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#334544">TOOLCHAIN: Docker · CMake · Ninja · STM32 HAL2 · PyQt6 Companion</text>
+</svg>

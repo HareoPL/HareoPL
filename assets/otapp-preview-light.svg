@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" width="480" height="270" role="img" aria-label="OTApp v2.0 Multi-MCU OpenThread Middleware Architecture">
+  <defs>
+    <linearGradient id="ot-bg-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7faf9"/>
+      <stop offset="60%" stop-color="#eef4f3"/>
+      <stop offset="100%" stop-color="#e8f0ee"/>
+    </linearGradient>
+    <linearGradient id="ot-top-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0e7490"/>
+      <stop offset="55%" stop-color="#15803d"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Light Sage-Mist Canvas Matching Banner Palette -->
+  <rect x="1" y="1" width="478" height="268" rx="10" fill="url(#ot-bg-l)" stroke="#b8cac8" stroke-width="1.5"/>
+  <rect x="1" y="1" width="478" height="3" rx="1.5" fill="url(#ot-top-l)"/>
+
+  <!-- Top Core Box -->
+  <rect x="20" y="18" width="440" height="62" rx="8" fill="#ffffff" stroke="#0e7490" stroke-width="1.4"/>
+  <text x="240" y="42" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#1e2a2c">OTApp v2.0 Core (Embedded C · OOP)</text>
+  <text x="240" y="64" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#0e7490">Zero-Copy &lt;5 KB RAM  ·  Binary TLV  ·  CoAP Observe  ·  SRP</text>
+
+  <!-- Port Abstraction Strip -->
+  <rect x="52" y="96" width="376" height="26" rx="5" fill="#e1f2f5" stroke="#0e7490" stroke-width="1"/>
+  <text x="240" y="113" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#155e75">Port Abstraction: OpenThread · FreeRTOS · NVS</text>
+
+  <!-- Connector Lines -->
+  <g stroke="#7c9290" stroke-width="1.4">
+    <line x1="240" y1="80" x2="240" y2="96"/>
+    <line x1="90" y1="122" x2="90" y2="140"/>
+    <line x1="240" y1="122" x2="240" y2="140"/>
+    <line x1="390" y1="122" x2="390" y2="140"/>
+  </g>
+
+  <!-- 3 Target Hardware Boxes -->
+  <rect x="20" y="140" width="140" height="64" rx="7" fill="#ffffff" stroke="#bccbc9" stroke-width="1.2"/>
+  <circle cx="29" cy="150" r="2.3" fill="#b45309"/>
+  <text x="90" y="162" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" fill="#1e2a2c">ESP32-C6</text>
+  <text x="90" y="180" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#4c5e5c">RISC-V · ESP-IDF</text>
+  <text x="90" y="195" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#0e7490">RMT LED + NVS</text>
+
+  <rect x="170" y="140" width="140" height="64" rx="7" fill="#ffffff" stroke="#bccbc9" stroke-width="1.2"/>
+  <circle cx="179" cy="150" r="2.3" fill="#b45309"/>
+  <text x="240" y="162" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" fill="#1e2a2c">STM32WBA65</text>
+  <text x="240" y="180" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#4c5e5c">Cortex-M33 · GPDMA</text>
+  <text x="240" y="195" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#0e7490">4x NVM + RNG Fix</text>
+
+  <rect x="320" y="140" width="140" height="64" rx="7" fill="#ffffff" stroke="#bccbc9" stroke-width="1.2"/>
+  <circle cx="329" cy="150" r="2.3" fill="#b45309"/>
+  <text x="390" y="162" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" fill="#1e2a2c">STM32H750</text>
+  <text x="390" y="180" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#4c5e5c">Cortex-M7 · XIP</text>
+  <text x="390" y="195" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#0e7490">TouchGFX 25 FPS</text>
+
+  <!-- Bottom Verification Bar -->
+  <rect x="20" y="220" width="440" height="32" rx="6" fill="#e6f6ec" stroke="#15803d" stroke-width="1.1"/>
+  <text x="240" y="240" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#166534">HOST TESTS: 227+ Unity &amp; FFF Unit Tests  ·  Border Router (S3+H2)</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" width="1000" height="210" role="img" aria-label="Jan Łukaszewicz — Embedded C Engineer, Hardware Bring-up &amp; Diagnostics, Embedded Security">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f0f9ff"/>
+    </linearGradient>
+    <linearGradient id="accent-line-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="60%" stop-color="#0369a1"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <pattern id="grid-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#e2e8f0" stroke-width="0.7" opacity="0.7"/>
+    </pattern>
+  </defs>
+
+  <!-- Card Canvas -->
+  <rect x="1" y="1" width="998" height="208" rx="12" fill="url(#bg-light)" stroke="#d0d7de" stroke-width="1.5"/>
+  <rect x="1" y="1" width="998" height="208" rx="12" fill="url(#grid-light)"/>
+  <rect x="1" y="1" width="998" height="4" rx="2" fill="url(#accent-line-l)"/>
+
+  <!-- Subtle PCB Traces & Oscilloscope Waveform -->
+  <g fill="none" stroke="#0284c7" stroke-width="1.5" opacity="0.22">
+    <path d="M 720 42 L 772 42 L 792 62 L 955 62"/>
+    <path d="M 745 84 L 810 84 L 832 106 L 962 106"/>
+    <path d="M 700 166 L 764 166 L 784 146 L 948 146"/>
+    <circle cx="720" cy="42" r="3.5" fill="#ffffff"/>
+    <circle cx="745" cy="84" r="3.5" fill="#ffffff"/>
+    <circle cx="700" cy="166" r="3.5" fill="#ffffff"/>
+    <circle cx="955" cy="62" r="3.5" fill="#0284c7"/>
+    <circle cx="962" cy="106" r="3.5" fill="#0284c7"/>
+    <circle cx="948" cy="146" r="3.5" fill="#059669"/>
+  </g>
+  <g fill="none" stroke="#059669" stroke-width="1.8" opacity="0.7">
+    <polyline points="738,132 764,132 764,114 786,114 786,132 802,132 802,114 816,114 816,132 840,132 840,114 868,114 868,132 886,132 886,114 902,114 902,132 940,132"/>
+  </g>
+  <text x="738" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#64748b" letter-spacing="0.08em">CH1: CAN-FD / 802.15.4  |  TRIG: RISING</text>
+
+  <!-- Primary Typography -->
+  <text x="42" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#0f172a" letter-spacing="-0.02em">Jan Łukaszewicz</text>
+  <text x="42" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#0284c7">Embedded C Engineer  ·  Hardware Bring-up &amp; Diagnostics  ·  Embedded Security (CRA)</text>
+
+  <!-- Subtle Monospace Hardware Spec Line -->
+  <rect x="42" y="138" width="628" height="34" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <circle cx="58" cy="155" r="4" fill="#059669"/>
+  <text x="72" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#334155">STM32 (M4/M7/M33)  |  ESP32 (RISC-V)  |  FreeRTOS / ThreadX  |  CAN-FD  |  Unity / FFF</text>
+</svg>

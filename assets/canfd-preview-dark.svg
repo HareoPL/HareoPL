@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 250" width="860" height="250" role="img" aria-label="Dual CAN-FD STM32C542 Platform and ISO-TP Anti-Brick OTA Bootloader">
+  <defs>
+    <linearGradient id="cf-bg-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#192224"/>
+      <stop offset="55%" stop-color="#222e30"/>
+      <stop offset="100%" stop-color="#1b2726"/>
+    </linearGradient>
+    <linearGradient id="cf-top-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#56c4d3"/>
+      <stop offset="55%" stop-color="#4ade80"/>
+      <stop offset="100%" stop-color="#d4a843"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Full-Width Industrial Sage-Charcoal Card -->
+  <rect x="1" y="1" width="858" height="248" rx="12" fill="url(#cf-bg-d)" stroke="#4c5c5e" stroke-width="1.5"/>
+  <rect x="1" y="1" width="858" height="3.5" rx="2" fill="url(#cf-top-d)"/>
+
+  <!-- Top MCU Header -->
+  <rect x="24" y="20" width="812" height="44" rx="8" fill="#11191b" stroke="#56c4d3" stroke-width="1.5"/>
+  <circle cx="44" cy="42" r="3.5" fill="#d4a843"/>
+  <text x="435" y="48" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#ffffff">STM32C542RC  ·  Arm Cortex-M33 (144 MHz)  ·  FreeRTOS + Bare-Metal Boot</text>
+
+  <!-- Left Block: Dual CAN-FD + Bridge -->
+  <rect x="24" y="78" width="392" height="114" rx="8" fill="#11191b" stroke="#46595b" stroke-width="1.3"/>
+  <text x="220" y="104" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="16" font-weight="700" fill="#67e8f9">Dual CAN-FD Engine (16/16 PASS)</text>
+  <rect x="42" y="116" width="356" height="28" rx="5" fill="#1b2c30" stroke="#4a7b82" stroke-width="1"/>
+  <text x="220" y="135" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#e6f2f0">FDCAN1 &amp; FDCAN2 · Classic to 8 Mbps FD+BRS</text>
+  <rect x="42" y="152" width="356" height="28" rx="5" fill="#1b2c30" stroke="#4a7b82" stroke-width="1"/>
+  <text x="220" y="171" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#e6f2f0">Runtime UART -&gt; CAN Bridge + Pure-C Port DIP</text>
+
+  <!-- Right Block: ISO-TP OTA Bootloader -->
+  <rect x="444" y="78" width="392" height="114" rx="8" fill="#11191b" stroke="#4ade80" stroke-width="1.3"/>
+  <text x="640" y="104" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="16" font-weight="700" fill="#4ade80">ISO-TP OTA Bootloader (&lt; 2 ms Boot)</text>
+  <rect x="462" y="116" width="356" height="28" rx="5" fill="#0c1f17" stroke="#22c55e" stroke-width="1"/>
+  <text x="640" y="135" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#d1fae5">Deferred Vector Commit + Bootloader Staging Slot</text>
+  <rect x="462" y="152" width="356" height="28" rx="5" fill="#0c1f17" stroke="#22c55e" stroke-width="1"/>
+  <text x="640" y="171" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#d1fae5">Silent Anti-Brick Recovery (SHARED_RAM CRC32)</text>
+
+  <!-- Gold Bus Connector -->
+  <line x1="416" y1="135" x2="444" y2="135" stroke="#d4a843" stroke-width="2.5"/>
+
+  <!-- Bottom Toolchain & Verification Bar -->
+  <rect x="24" y="204" width="812" height="32" rx="6" fill="#11191b" stroke="#46595b" stroke-width="1.1"/>
+  <text x="430" y="225" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#d8e6e4">BUILD &amp; QA: Docker · CMake/Ninja · PyQt6 OTA Studio · 6-Stage Fault-Injection HIL</text>
+</svg>
